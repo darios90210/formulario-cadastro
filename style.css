@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: "Poppins", sans-serif;
+}
+
+:root {
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 1.6rem;
+    background: oklch(25% 0.05 130);
+    color: oklch(90% 0.1 90);
+}
+#page {
+    max-width: 1200px;
+    margin-inline: auto;
+}
+
+header {
+    padding-block: 3rem;
+    text-align: center;
+}
+
+fieldset {
+    padding: 2rem;
+    border-radius: 1rem;
+    margin-bottom: 3rem;
+}
+
+fieldset div {
+    margin-bottom: 1rem;
+
+    label {
+        display: block;
+        margin-bottom: .5rem;
+    }
+
+    input {
+        padding: 1rem;
+        border-radius: 1rem;
+        border: none;
+        color: oklch(40% 0 0);
+    }
+
+    input:focus {
+        outline: 2px solid oklch(80% 0.2 160);
+    }
+    
+    input::placeholder {
+        color: oklch(55% 0 0);
+    }
+
+    input[type=checkbox],
+    input[type=radio] {
+        outline: none;
+    }
+
+    input[type=checkbox] + label,
+    input[type=radio] + label {
+        display: inline;
+
+    }
+
+    select {
+        padding: 1rem;
+        border-radius: 1rem;
+        outline: none;
+    }
+
+}
+
+@media(max-width: 600px) {
+    body{
+        padding-inline: 1rem;
+    }
+}
+
+button {
+    font-size: 1.6rem;
+    border-radius: 1rem;
+    border: none;
+    color: oklch(20% 0 0);
+    margin-bottom: 3rem;    
+}
